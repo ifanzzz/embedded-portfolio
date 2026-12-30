@@ -1,0 +1,32 @@
+# 编译产物
+*.hex
+*.bin
+*.o
+*.lst
+*.map
+*.crf
+*.d
+*.axf
+*.htm
+*.dep
+
+# Keil / 工程临时目录
+Listings/
+Objects/
+DebugConfig/
+*.uvguix.*
+*.bak
+
+# Proteus 备份与临时文件
+*.pbk
+*.dsn.bak
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 日志与临时输出
+*.log
+tmp/
